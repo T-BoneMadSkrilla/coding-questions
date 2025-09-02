@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodingBat Logic-2 Demo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .demo-section {
+            background: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .solution {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 6px;
+            border-left: 4px solid #007bff;
+            margin: 10px 0;
+            font-family: monospace;
+        }
+        .test-case {
+            background: #e9ecef;
+            padding: 10px;
+            border-radius: 4px;
+            margin: 5px 0;
+        }
+        h1, h2 { color: #333; }
+        .highlight { background: #fff3cd; padding: 2px 4px; border-radius: 3px; }
+    </style>
+</head>
+<body>
+    <h1>🧱 CodingBat Logic-2 Demo Solutions</h1>
+    
+    <div class="demo-section">
+        <h2>Problem 1: makeBricks</h2>
+        <p><strong>Problem:</strong> We want to make a row of bricks that is <span class="highlight">goal</span> inches long. We have a number of small bricks (1 inch each) and big bricks (5 inches each). Return true if it is possible to make the goal by choosing from the given bricks.</p>
+        
+        <h3>JavaScript Solution:</h3>
+        <div class="solution">
+function makeBricks(small, big, goal) {
+    // Calculate how many big bricks we can use
+    const maxBigBricks = Math.min(big, Math.floor(goal / 5));
+    const remainingLength = goal - (maxBigBricks * 5);
+    return remainingLength <= small;
+}
+        </div>
+        
+        <h3>Python Solution:</h3>
+        <div class="solution">
+def make_bricks(small, big, goal):
+    # Calculate how many big bricks we can use
+    max_big_bricks = min(big, goal // 5)
+    remaining_length = goal - (max_big_bricks * 5)
+    return remaining_length <= small
+        </div>
+        
+        <h3>Java Solution:</h3>
+        <div class="solution">
+public boolean makeBricks(int small, int big, int goal) {
+    // Calculate how many big bricks we can use
+    int maxBigBricks = Math.min(big, goal / 5);
+    int remainingLength = goal - (maxBigBricks * 5);
+    return remainingLength <= small;
+}
+        </div>
+        
+        <h3>Test Cases:</h3>
+        <div class="test-case">makeBricks(3, 1, 8) → true ✓</div>
+        <div class="test-case">makeBricks(3, 1, 9) → false ✓</div>
+        <div class="test-case">makeBricks(3, 2, 10) → true ✓</div>
+        <div class="test-case">makeBricks(1, 4, 12) → false ✓</div>
+        <div class="test-case">makeBricks(7, 1, 11) → true ✓</div>
+    </div>
+    
+    <div class="demo-section">
+        <h2>Problem 2: loneSum</h2>
+        <p><strong>Problem:</strong> Given 3 int values, a b c, return their sum. However, if one of the values is the same as another of the values, it does not count towards the sum.</p>
+        
+        <h3>JavaScript Solution:</h3>
+        <div class="solution">
+function loneSum(a, b, c) {
+    if (a === b && b === c) return 0;
+    if (a === b) return c;
+    if (a === c) return b;
+    if (b === c) return a;
+    return a + b + c;
+}
+        </div>
+        
+        <h3>Python Solution:</h3>
+        <div class="solution">
+def lone_sum(a, b, c):
+    if a == b and b == c:
+        return 0
+    if a == b:
+        return c
+    if a == c:
+        return b
+    if b == c:
+        return a
+    return a + b + c
+        </div>
+        
+        <h3>Java Solution:</h3>
+        <div class="solution">
+public int loneSum(int a, int b, int c) {
+    if (a == b && b == c) return 0;
+    if (a == b) return c;
+    if (a == c) return b;
+    if (b == c) return a;
+    return a + b + c;
+}
+        </div>
+        
+        <h3>Test Cases:</h3>
+        <div class="test-case">loneSum(1, 2, 3) → 6 ✓</div>
+        <div class="test-case">loneSum(3, 2, 3) → 2 ✓</div>
+        <div class="test-case">loneSum(3, 3, 3) → 0 ✓</div>
+        <div class="test-case">loneSum(5, 5, 7) → 7 ✓</div>
+        <div class="test-case">loneSum(9, 2, 2) → 9 ✓</div>
+    </div>
+    
+    <div class="demo-section">
+        <h2>🎯 Key Learning Points</h2>
+        <ul>
+            <li><strong>Boolean Logic:</strong> Understanding true/false conditions and logical operators</li>
+            <li><strong>Mathematical Reasoning:</strong> Breaking down problems into mathematical steps</li>
+            <li><strong>Conditional Logic:</strong> Using if-else statements effectively</li>
+            <li><strong>Optimization:</strong> Finding efficient solutions without loops</li>
+            <li><strong>Edge Cases:</strong> Handling special cases like all values being equal</li>
+        </ul>
+        
+        <p><strong>Next Steps:</strong> Open <code>index.html</code> to practice these problems interactively!</p>
+    </div>
+</body>
+</html>

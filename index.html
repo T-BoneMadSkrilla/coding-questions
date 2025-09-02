@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Coding Questions</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="problem-container">
+            <div class="problem-card" id="loneSum">
+                <div class="problem-header">
+                    <h2>Problem 1: loneSum</h2>
+                </div>
+                <div class="problem-description">
+                    <p>Given 3 int values, a b c, return their sum. However, if one of the values is the same as another of the values, it does not count towards the sum.</p>
+                    <div class="examples">
+                        <h4>Examples:</h4>
+                        <ul>
+                            <li><code>loneSum(1, 2, 3)</code> → <code>6</code></li>
+                            <li><code>loneSum(3, 2, 3)</code> → <code>2</code></li>
+                            <li><code>loneSum(3, 3, 3)</code> → <code>0</code></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="solution-section">
+                    <h4>Function:</h4>
+                    <div class="code-editor">
+                        <textarea id="code1" placeholder="Write your solution here..."></textarea>
+                    </div>
+                    <button class="go-btn" onclick="testLoneSum()">Go!</button>
+                    <div class="result" id="result1"></div>
+                </div>
+            </div>
+            
+            <div class="problem-card" id="makeBricks">
+                <div class="problem-header">
+                    <h2>Problem 2: makeBricks</h2>
+                </div>
+                <div class="problem-description">
+                    <p>We want to make a row of bricks that is <strong>goal</strong> inches long. We have a number of small bricks (1 inch each) and big bricks (5 inches each). Return true if it is possible to make the goal by choosing from the given bricks.</p>
+                    <div class="examples">
+                        <h4>Examples:</h4>
+                        <ul>
+                            <li><code>makeBricks(3, 1, 8)</code> → <code>true</code></li>
+                            <li><code>makeBricks(3, 1, 9)</code> → <code>false</code></li>
+                            <li><code>makeBricks(3, 2, 10)</code> → <code>true</code></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="solution-section">
+                    <h4>Function:</h4>
+                    <div class="code-editor">
+                        <textarea id="code2" placeholder="Write your solution here..."></textarea>
+                    </div>
+                    <button class="go-btn" onclick="testMakeBricks()">Go!</button>
+                    <div class="result" id="result2"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
